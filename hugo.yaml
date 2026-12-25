@@ -1,12 +1,12 @@
-baseURL: http://0.0.0.0:1313/
-title: Documentation
+baseURL: https://gazillionarchive.github.io/
+title: Gazillion Archive
 theme: hugo-book
 
-copyright: "This is a copyright placeholder"
+#copyright: "This is a copyright placeholder"
 
 # Book configuration
 disablePathToLower: true
-enableGitInfo: true
+enableGitInfo: false
 
 # Needed for mermaid/katex shortcodes
 markup:
@@ -39,18 +39,22 @@ markup:
 
 menu:
   home:
-    - name: "Documentation"
-      pageRef: "/docs/"
-      weight: 10
-    - name: "Github"
-      url: "https://github.com/alex-shpak/hugo-book/"
+#    - name: "Marvel Heroes Version History"
+#      pageRef: "/version-history/"
+#      weight: 10
+    - name: "GitHub"
+      url: "https://github.com/gazillionarchive"
       weight: 20
 
   # before: []
-  after:
-    - name: "Github"
-      url: "https://github.com/alex-shpak/hugo-book"
+  before:
+    - name: "Marvel Heroes Version History"
+      pageRef: "/version-history/"
       weight: 10
+#  after:
+#    - name: "Github"
+#      url: "https://github.com/alex-shpak/hugo-book"
+#      weight: 10
 
 taxonomies:
   tag: tags
@@ -76,7 +80,7 @@ params:
   # (Optional, default docs) Specify root page to render child pages as menu.
   # Page is resoled by .GetPage function: https://gohugo.io/functions/getpage/
   # For backward compatibility you can set '*' to render all sections to menu. Acts same as '/'
-  # BookSection: docs
+  BookSection: version-history
 
   # (Optional, default none) Set template for commit link for the page. Requires enableGitInfo.
   # When set enabled 'Last Modified' and a link to the commit in the footer of the page.

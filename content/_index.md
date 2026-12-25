@@ -4,17 +4,20 @@ layout: landing
 
 <div class="book-hero">
 
-# Documentation {anchor=false}
-This content is rendered from `content/index.md`
+# Gazillion Archive {anchor=false}
 
-{{<button href="/docs/">}}Action{{</button>}}
+This website documents the history of the now defunct online action RPG Marvel Heroes (also known as Marvel Heroes 2015, Marvel Heroes 2016, and Marvel Heroes Omega).
 
 </div>
 
 {{% columns %}}
-- ## Nunc infans rigidique etiam
-  Lorem markdownum quondam mediamque visis aevi, peregrinaeque Aeacidae, vita vos? Iacet exhortatus picta plures; placet Pandrose tremescere; mediis aera enim resonat scinditur dea nocuit fabrilis est per. Signum pater paventes pectore maris humo, aegide illos religarat si! Romana secutis erat, cum omnia vincere virtutem nomine ascensu poenas? Gradus cum quoque potitur.
 
-- ## Carmina fallacia polluit lenta
-  Lorem markdownum, omnes exire lumen noctis concava multaque fieri inplevere oculi *nisi sua* subigebat iamque? Herse sum `hardBox`, pervenit linguae altera. Clymenen magna illi latera parent omnia felicia ter bifurcum nulla atque alta cannas ita? Pariter stetit carina adspexerit spargentem festa concrevit `process_upnp` primos! Huic et sulphure paelice iuppiter vitat quem genitas, fera vertice relinque.
+- ## [Version History](/version-history/)
+  
+  Explore the history of over 200 versions of Marvel Heroes released over the game's short but eventful four year run.
+
+- ## [Blog](/posts/)
+  
+  Get the latest updates on our archival efforts.
+
 {{% /columns %}}

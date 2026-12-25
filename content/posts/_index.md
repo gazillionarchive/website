@@ -1,6 +1,6 @@
 ---
 menu:
-  after:
+  before:
     weight: 5
 title: Blog
 ---
