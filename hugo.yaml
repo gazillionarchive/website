@@ -39,22 +39,21 @@ markup:
 
 menu:
   home:
-#    - name: "Marvel Heroes Version History"
-#      pageRef: "/version-history/"
-#      weight: 10
+    - name: "Discord"
+      url: "https://discord.gg/hjR8Bj52t3"
+      weight: 10
     - name: "GitHub"
       url: "https://github.com/gazillionarchive"
       weight: 20
 
-  # before: []
   before:
     - name: "Marvel Heroes Version History"
       pageRef: "/version-history/"
       weight: 10
-#  after:
-#    - name: "Github"
-#      url: "https://github.com/alex-shpak/hugo-book"
-#      weight: 10
+# after:
+#   - name: "Github"
+#     url: "https://github.com/alex-shpak/hugo-book"
+#     weight: 10
 
 taxonomies:
   tag: tags
