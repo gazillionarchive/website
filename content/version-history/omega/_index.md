@@ -7,7 +7,7 @@ weight: 50
 
 ## Overview
 
-The Omega Era of Marvel Heroes was the final period before the game's shutdown in November 2017. Beginning with a large scaled system update dubbed the "Biggest Update Ever" (BUE) in January 2017, in this era the game underwent a large scale technical and gameplay overhaul to accomodate the ports to PlayStation 4 and Xbox One.
+The Omega Era of Marvel Heroes was the final period before the game's shutdown in November 2017. Beginning with a large scale update dubbed the "Biggest Update Ever" (BUE) in January 2017, in this era the game underwent a substantial technical and gameplay overhaul to accomodate the ports to PlayStation 4 and Xbox One.
 
 ## Major Versions
 
