@@ -2,7 +2,7 @@ baseURL: https://gazillionarchive.github.io/
 title: Gazillion Archive
 theme: hugo-book
 
-#copyright: "This is a copyright placeholder"
+copyright: "This website is not affiliated with Gazillion or any other rights holder. All trademarks are properties of their respective owners."
 
 # Book configuration
 disablePathToLower: true
