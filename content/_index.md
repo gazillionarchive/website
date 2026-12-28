@@ -16,6 +16,10 @@ This website documents the history of the now defunct online action RPG Marvel H
   
   Explore the history of over 200 versions of Marvel Heroes released over the game's short but eventful four year run.
 
+- ## [Historical Sources](/historical-sources/) {anchor=false}
+  
+  Browse our collection of raw historical sources, such as press releases, developer posts, and more.
+
 - ## [Blog](/posts/) {anchor=false}
   
   Get the latest updates on our archival efforts.

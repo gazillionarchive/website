@@ -47,9 +47,13 @@ menu:
       weight: 20
 
   before:
+    - name: "Historical Sources"
+      pageRef: "/historical-sources/"
+      weight: 10
     - name: "Marvel Heroes Version History"
       pageRef: "/version-history/"
-      weight: 10
+      weight: 20
+
 # after:
 #   - name: "Github"
 #     url: "https://github.com/alex-shpak/hugo-book"
